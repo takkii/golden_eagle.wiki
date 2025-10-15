@@ -20,13 +20,15 @@
 
 ※ GitHub Freeプラン、無料は2000分までの制限があります。この顔認証システムを利用したCIは、250回/月が目安です。
 
-- [x] 1対多の顔認識を実現、公開先は[facecompare.py](https://github.com/takkii/golden_eagle/blob/main/facecompare.py)です。
+- [x] 1対多の顔認識のためのデータ分析ファイルを作成しました。([analyze.py](https://github.com/takkii/golden_eagle/blob/main/analyze.py))
+
+- [x] analyzeフォルダ内、顔認識データ分析用ファイル構成にしました。
 
 ※ pypiパッケージとバージョンの相違があります。
 
 - [x] プロジェクト内のファイルを実行できるように修正しました。
 
-- [x] 緑色の線が表示されなくなったことに対するメンテナンスをしました。
+- [x] 緑色の線が表示されなくなったことに対する定期メンテナンスをしました。
 
 > 更新履歴: 2025/10/15🆙
 
