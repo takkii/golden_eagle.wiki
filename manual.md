@@ -8,7 +8,9 @@
 
 ※ Change_history: [2025/07/14]🆙
 
-#### Getting started
+#### Getting started 
+
+Use, Google translate.
 
 ```markdown
 The lower the accuracy, the greater the possibility that it is the same person.
