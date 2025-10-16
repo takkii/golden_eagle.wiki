@@ -10,7 +10,7 @@
 
 #### Getting started 
 
-Use, Google translate.
+Using, Google translate.
 
 ```markdown
 The lower the accuracy, the greater the possibility that it is the same person.
