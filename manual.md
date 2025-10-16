@@ -14,8 +14,6 @@
 The lower the accuracy, the greater the possibility that it is the same person.
 ```
 
-※ The accuracy will never be 0 even for the same photo.
-
 > I did a face comparison based on the resume photos used in job hunting for people in their 20s to early 40s. 
 
 > If the accuracy was not kept below 0.31, the results would look like someone else's face,
