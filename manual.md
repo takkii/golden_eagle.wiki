@@ -1,5 +1,5 @@
 <div align="right">
-    English (origin) / English (<a href="https://github.com/takkii/golden_eagle/blob/main/wiki/manual.md">HEAD</a>) / <a href="https://github.com/takkii/golden-eagle/wiki/manual_ja">Japanese</a>
+    English (origin) / English (<a href="https://github.com/takkii/golden_eagle/blob/main/wiki/manual.md">HEAD</a>) / <a href="https://github.com/takkii/golden_eagle/wiki/manual_ja">Japanese</a>
 </div>
 
 ### Golden-Eagle
