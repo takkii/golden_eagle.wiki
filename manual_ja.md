@@ -198,6 +198,12 @@ numpy 2.3.3 # 最新、python3.14.0に対応
 
 ※ 定期メンテナンスです。
 
+#### v1.0.5.9
+
+- JetBrains、PyCharm Community Editionに移行しました。
+
+※ 移行元はVSCodeです。念の為、既存のままにします。
+
 #### 環境構築
 
 ```markdown
