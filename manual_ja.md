@@ -27,11 +27,13 @@
 
 - [x] 精度評価がfalseのとき、独自例外を発生するライブラリです。短絡ライブラリの顔認識版という位置づけです。
 
-- [x] security.pyを移植、時間設定が出来ます。
+- [x] security.pyを移植、ライブラリ(main.py)から時間設定が出来ます。([security_ga.py](https://github.com/takkii/golden_eagle/blob/main/security_ga.py))
 
-- [x] recognition.pyを移植、ライブラリ(main.py)から指定した2人分のリアルタイム顔認識を起動できます。
+※ 指定を秒・分・日に変更するときなど、外部ファイル(security.py)に追加し起動してください。
 
-※ 2人分以上のリアルタイム顔認識には、外部ファイル(recognition.py)に追加してください。
+- [x] recognition.pyを移植、ライブラリ(main.py)から指定した2人分のリアルタイム顔認識を起動できます。([recognition_ga.py](https://github.com/takkii/golden_eagle/blob/main/recognition_ga.py))
+
+※ 2人分以上のリアルタイム顔認識には、外部ファイル(recognition.py)に追加し起動してください。
 
 #### 更新履歴: 2026/01/25🆙
 
@@ -214,13 +216,13 @@ JetBrains、Clionの非商用ライセンスに移行しました。
 
 #### v1.0.5.10
 
-- security.pyを移植しました。
+- security.pyを移植後、外部ファイルを作成しました。([security_ga.py](https://github.com/takkii/golden_eagle/blob/main/security_ga.py))
 
 ※ 防犯カメラ機能、起動前に時間設定が出来ます。
 
 #### v1.0.6
 
-- recognition.pyを移植しました。
+- recognition.pyを移植後、外部ファイルを作成しました。([recognition_ga.py](https://github.com/takkii/golden_eagle/blob/main/recognition_ga.py))
 
 ※ 指定した2人分のリアルタイム顔写真がライブラリから起動できます。
 
