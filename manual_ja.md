@@ -39,7 +39,7 @@
 
 ※ 2人分以上のリアルタイム顔認識には、外部ファイル([recognition.py](https://github.com/takkii/golden_eagle/blob/main/recognition.py#L64))に追加し起動してください。
 
-#### 更新履歴: 2026/01/25🆙
+#### 更新履歴: 2026/01/26🆙
 
 - [x] 日本語を加筆し編集をしました。
 
