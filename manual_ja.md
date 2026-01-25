@@ -7,9 +7,9 @@
 
 - [x] 顔認識システムを細分化しました。
 
-- [x] レッドアイズブラックドラゴンのマスコットをジオラマ風に画像加工しREADMEに表示しました。
+- [x] レッドアイズブラックドラゴンのストラップをジオラマ風に画像加工しREADME.mdに表示しました。
 
-※ 次の更新で、READMEレイアウトが崩れます。[PyPi](https://pypi.org/project/golden-eagle/)側で画像を読めないためです。
+※ 次の更新で、[PyPi](https://pypi.org/project/golden-eagle/)側READMEレイアウトが崩れます、原因は画像を読めないためです。
 
 #### 実装済み
 
