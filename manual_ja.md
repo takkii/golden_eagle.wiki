@@ -233,7 +233,7 @@ JetBrains、Clionの非商用ライセンスに移行しました。
 
 #### v1.0.6.1
 
-- main.py/recognition.py、内部/外部カメラの読み込みを同時から切り分けました。
+- [main.py](https://github.com/takkii/golden_eagle/blob/main/golden_eagle/main.py#L160)/[recognition.py](https://github.com/takkii/golden_eagle/blob/main/recognition.py#L60)、内部/外部カメラの読み込みを同時から切り分けました。
 
 ※ 同じ値を読まないので、個別でカメラを設定出来ます。
 
