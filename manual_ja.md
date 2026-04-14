@@ -220,20 +220,20 @@ JetBrains、Clionの非商用ライセンスに移行しました。
 
 #### v1.0.5.10
 
-- security.pyを移植後、外部ファイルを作成しました。([security_ga.py](https://github.com/takkii/golden_eagle/blob/main/security_ga.py))
+- security.pyを移植後、外部ファイルを作成しました。
 
 ※ 防犯カメラ機能、起動前に時間設定が出来ます。
 
 #### v1.0.6
 
-- recognition.pyを移植後、外部ファイルを作成しました。([recognition_ga.py](https://github.com/takkii/golden_eagle/blob/main/recognition_ga.py))
+- recognition.pyを移植後、外部ファイルを作成しました。
 
 ※ 指定した2人分のリアルタイム顔写真がライブラリから起動できます。
 
 
 #### v1.0.6.1
 
-- [main.py](https://github.com/takkii/golden_eagle/blob/main/golden_eagle/main.py#L160)/[recognition.py](https://github.com/takkii/golden_eagle/blob/main/recognition.py#L60)、内部/外部カメラの読み込みを同時から切り分けました。
+- 内部/外部カメラの読み込みを同時から切り分けました。
 
 ※ 同じ値を読まないので、個別でカメラを設定出来ます。
 
