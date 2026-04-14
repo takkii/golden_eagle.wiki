@@ -1,5 +1,5 @@
 <div align="right">
-    英語 (<a href="https://github.com/takkii/golden_eagle/wiki/manual">原文</a>) / 日本語 / 日本語 (<a href="https://github.com/takkii/golden_eagle/blob/main/wiki/manual_ja.md">HEAD</a>)
+    <a href="https://github.com/takkii/golden_eagle/wiki/manual">英語</a> / 日本語
     <p> ※ 英文を加筆し、日本語化しました。</p>
 </div>
 
