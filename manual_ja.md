@@ -9,7 +9,7 @@
 
 - [x] レッドアイズブラックドラゴンのストラップをデータ加工しました。
 
-※ 次の更新で、[PyPi](https://pypi.org/project/golden-eagle/)側READMEレイアウトが崩れます、原因は画像を読めないためです。
+※ 次の更新で、[PyPi](https://pypi.org/project/golden-eagle/) / READMEレイアウトが崩れます、原因は画像を読めないためです。
 
 #### 実装済み
 
