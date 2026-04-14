@@ -212,8 +212,6 @@ numpy 2.3.3 # 最新、python3.14.0に対応
 
 #### v1.0.5.9 ~ 
 
-<s> JetBrains、PyCharm Community Editionに移行しました。</s>
-
 JetBrains、Clionの非商用ライセンスに移行しました。
 
 ※ PyCharmのライセンスが変更されて非商用ライセンスが提供されないため。
