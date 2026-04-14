@@ -19,7 +19,7 @@
 
 ※ GitHub Freeプラン、無料は2000分までの制限があります。この顔認証システムを利用したCIは、250回/月が目安です。
 
-- [x] 1対多の顔認識のためのデータ分析ファイルを作成しました。([analyze.py](https://github.com/takkii/golden_eagle/blob/main/analyze.py))
+- [x] 1対多の顔認識のためのデータ分析ファイルを作成しました。
 
 - [x] analyzeフォルダ内、顔認識データ分析用ファイル構成にしました。
 
@@ -31,13 +31,13 @@
 
 - [x] 精度評価がfalseのとき、独自例外を発生するライブラリです。短絡ライブラリの顔認識版という位置づけです。
 
-- [x] security.pyを移植、ライブラリ(main.py)から時間設定が出来ます。([security_ga.py](https://github.com/takkii/golden_eagle/blob/main/security_ga.py))
+- [x] security.pyを移植、ライブラリ(main.py)から時間設定が出来ます。
 
-※ 指定を秒・分・日に変更するときなど、指定箇所を外部ファイル([security.py](https://github.com/takkii/golden_eagle/blob/main/security.py#L31))を変更し起動してください。
+※ 指定を秒・分・日に変更するときなど、指定箇所を外部ファイルを変更し起動してください。
 
-- [x] recognition.pyを移植、ライブラリ(main.py)から指定した2人分のリアルタイム顔認識を起動できます。([recognition_ga.py](https://github.com/takkii/golden_eagle/blob/main/recognition_ga.py))
+- [x] recognition.pyを移植、ライブラリ(main.py)から指定した2人分のリアルタイム顔認識を起動できます。
 
-※ 2人分以上のリアルタイム顔認識には、外部ファイル([recognition.py](https://github.com/takkii/golden_eagle/blob/main/recognition.py#L64))に追加し起動してください。
+※ 2人分以上のリアルタイム顔認識には、外部ファイルに追加し起動してください。
 
 #### 更新履歴: 2026/04/14🆙
 
